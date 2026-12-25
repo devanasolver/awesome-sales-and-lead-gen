@@ -60,6 +60,7 @@ Find public business data. Check each source's terms.
 
 - [apify/crawlee](https://github.com/apify/crawlee) ![stars](https://img.shields.io/github/stars/apify/crawlee?style=flat&label=%E2%98%85) - Web scraping and crawling library for Node.js. _(Apache-2.0)_
 - [laramies/theHarvester](https://github.com/laramies/theHarvester) ![stars](https://img.shields.io/github/stars/laramies/theHarvester?style=flat&label=%E2%98%85) - Gather public emails, subdomains and names for reconnaissance. _(GPL-2.0)_
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) ![stars](https://img.shields.io/github/stars/leadsets/leadsets-skills?style=flat&label=%E2%98%85) - GTM skills for AI agents that build B2B prospect lists, enrich and verify contacts, and clean CRM records using the Leadsets API (by the author). _(MIT)_
 - [scrapy/scrapy](https://github.com/scrapy/scrapy) ![stars](https://img.shields.io/github/stars/scrapy/scrapy?style=flat&label=%E2%98%85) - Fast Python framework for crawling and extracting data from sites. _(BSD-3-Clause)_
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) ![stars](https://img.shields.io/github/stars/sherlock-project/sherlock?style=flat&label=%E2%98%85) - Find usernames across social networks. _(MIT)_
 - [soxoj/maigret](https://github.com/soxoj/maigret) ![stars](https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=%E2%98%85) - Collect public profile information by username. _(MIT)_

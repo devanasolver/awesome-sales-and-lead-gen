@@ -270,5 +270,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-10-16"
+  },
+  {
+    "repo": "leadsets/leadsets-skills",
+    "category": "leads",
+    "description": "GTM skills for AI agents that build B2B prospect lists, enrich and verify contacts, and clean CRM records using the Leadsets API (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-25",
+    "last_commit": "2026-12-06"
   }
 ]
